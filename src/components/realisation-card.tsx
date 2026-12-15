@@ -5,7 +5,7 @@ import { projectRoute } from "@/src/i18n/config";
 import { useI18n } from "@/src/i18n/i18n-provider";
 import { Realisation } from "@/src/types";
 
-export function Card({ card }: { card: Realisation }) {
+export function RealisationCard({ card }: { card: Realisation }) {
   const { lang, t } = useI18n();
 
   return (

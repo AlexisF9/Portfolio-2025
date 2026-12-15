@@ -1,13 +1,6 @@
 "use client";
 
-import {
-  ArrowRight,
-  Calendar,
-  CodeXml,
-  Github,
-  Linkedin,
-  PersonStanding,
-} from "lucide-react";
+import { ArrowRight, Github, Linkedin } from "lucide-react";
 import { IconButton } from "./icon-button";
 import Link from "next/link";
 import Image from "next/image";
@@ -122,7 +115,7 @@ export default function Hero() {
         targets: disponibilityRef.current,
         from: { opacity: 0 },
         to: { opacity: 1, duration: 0.6, ease: "power2.out" },
-        at: 3,
+        at: 2.5,
         // Mobile : en même temps que le titre
         mobile: { trigger: titleRef.current, at: 0 },
       },

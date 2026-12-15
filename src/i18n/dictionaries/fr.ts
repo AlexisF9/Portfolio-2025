@@ -100,6 +100,37 @@ export const fr = {
       stage: "Stage",
     },
   },
+  propositions: {
+    title: "Ce que je fais pour vous",
+    subtitle:
+      "Du site vitrine à l'application métier, en mission complète ou en renfort de votre équipe.",
+    items: [
+      {
+        name: "showcase",
+        title: "Sites vitrines & landing pages",
+        text: "Des sites rapides, bien référencés et faciles à faire évoluer.",
+      },
+      {
+        name: "webapp",
+        title: "Applications web",
+        text: "Interfaces React, Vue.js ou Angular connectées à vos APIs, e-commerce et outils métier.",
+      },
+      {
+        name: "designSystem",
+        title: "Design systems",
+        text: "Librairies de composants documentées dans Storybook, Web Components avec Stencil.",
+      },
+      {
+        name: "accessibility",
+        title: "Accessibilité",
+        text: "Audits RGAA, tests au lecteur d'écran et corrections pour des interfaces utilisables par tous.",
+      },
+    ],
+  },
+  lastRealisations: {
+    title: "Mes dernières réalisations",
+    seeAll: "Voir mes {count} projets",
+  },
   projects: {
     title: "Mes réalisations",
     filters: {

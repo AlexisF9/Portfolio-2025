@@ -1,16 +1,17 @@
 "use client";
 import gsap from "gsap";
-import { Github, Linkedin, SquareArrowOutUpRight } from "lucide-react";
+import { SquareArrowOutUpRight } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import ScrollTrigger from "gsap/ScrollTrigger";
 import experiences from "@/public/experiences.json";
 import benevolat from "@/public/benevolat.json";
 import Image from "next/image";
-import { IconButton } from "./icon-button";
 import { useI18n } from "@/src/i18n/i18n-provider";
 import { formatPeriod } from "@/src/i18n";
 import { isHeroSequencePlaying, onHeroSequenceEnd } from "./hero-sequence";
+import { Propositions } from "./propositions";
+import { LastRealisations } from "./last-realisations";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -271,6 +272,8 @@ export function Intro() {
         ></span>
       </div>
 
+      <Propositions />
+
       <div className="max-w-7xl mx-auto pr-4 pl-4 md:pr-9 md:pl-9">
         <div id="skills" className="mt-20 md:mt-24">
           <h2 className="translate-anim text-xl md:text-2xl font-gothic dark:text-white mb-9">
@@ -299,6 +302,8 @@ export function Intro() {
             })}
           </ul>
         </div>
+
+        <LastRealisations />
 
         <div className="mt-20 md:mt-24">
           <h2 className="translate-anim text-xl md:text-2xl font-gothic dark:text-white mb-9">

@@ -1,5 +1,56 @@
 [
   {
+    "id": 13,
+    "name": "amelibre",
+    "title": "Âme Libre - Café peinture sur céramique",
+    "date": "2026",
+    "shortDescription": {
+      "fr": "Développement WordPress du site vitrine d'Âme Libre, un café peinture sur céramique.",
+      "en": "WordPress development of the showcase website for Âme Libre, a ceramic painting café."
+    },
+    "description": {
+      "fr": "J'ai intervenu de la création des maquettes du site jusqu'à sa mise en production. Le site a été développé sur WordPress avec un thème personnalisé. J'ai utilisé des plugins pour la galerie photo, ainsi que pour l'optimisation SEO. Le site est simple, responsive et optimisé pour les performances, offrant une expérience utilisateur fluide sur tous les appareils.",
+      "en": "I was involved from the creation of the website mockups to its production launch. The site was developed on WordPress with a custom theme. I used plugins for the photo gallery and SEO optimization. The site is simple, responsive, and performance-optimized, providing a smooth user experience across all devices."
+    },
+    "type": "pro",
+    "pictures": [
+      "/images/amelibre/amelibre1.webp",
+      "/images/amelibre/amelibre2.webp",
+      "/images/amelibre/amelibre3.webp",
+      "/images/amelibre/amelibre4.webp",
+      "/images/amelibre/amelibre5.webp",
+      "/images/amelibre/amelibre6.webp",
+      "/images/amelibre/amelibre7.webp",
+      "/images/amelibre/amelibre8.webp"
+    ],
+    "mainTechnos": [
+      {
+        "name": "wordpress",
+        "label": "WordPress"
+      }
+    ],
+    "technos": [
+      {
+        "name": "html",
+        "label": "HTML"
+      },
+      {
+        "name": "css",
+        "label": "CSS"
+      },
+      {
+        "name": "sass",
+        "label": "SCSS"
+      },
+      {
+        "name": "wordpress",
+        "label": "WordPress"
+      }
+    ],
+    "link": "https://amelibrecafe.fr/",
+    "github": null
+  },
+  {
     "id": 12,
     "name": "rectorat",
     "title": "Rectorat de Grenoble",
