@@ -1,13 +1,13 @@
 [
   {
     "id": 7,
-    "company": "Rectorat Grenoble",
+    "company": "À mon compte",
     "start": "2026-06",
-    "end": "2026-10",
+    "end": null,
     "type": "freelance",
     "role": { "fr": "Développeur Front-end", "en": "Front-end Developer" },
     "loc": "Grenoble",
-    "technos": ["stencil", "angular", "storybook"]
+    "technos": ["stencil", "angular", "storybook", "wordpress"]
   },
   {
     "id": 6,

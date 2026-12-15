@@ -1,4 +1,4 @@
-import { Card } from "@/src/components/card";
+import { RealisationCard } from "@/src/components/realisation-card";
 import realisations from "@/public/realisations.json";
 import { Realisation } from "@/src/types";
 import { useEffect, useRef } from "react";
@@ -7,7 +7,7 @@ import gsap from "gsap";
 
 gsap.registerPlugin(ScrollTrigger);
 
-export function CardsList(props: { filter: string }) {
+export function RealisationCardsList(props: { filter: string }) {
   const skillsRef = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
@@ -50,7 +50,7 @@ export function CardsList(props: { filter: string }) {
                     skillsRef.current[index] = el;
                   }}
                 >
-                  <Card card={el} />
+                  <RealisationCard card={el} />
                 </div>
               );
             })}

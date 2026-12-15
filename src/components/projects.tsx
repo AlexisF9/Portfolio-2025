@@ -1,8 +1,8 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
-import { CardsList } from "@/src/components/cards-list";
+import { RealisationCardsList } from "@/src/components/realisation-cards-list";
 import { useI18n } from "@/src/i18n/i18n-provider";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -87,7 +87,7 @@ export function Projects() {
         </div>
       </div>
 
-      <CardsList filter={filter} />
+      <RealisationCardsList filter={filter} />
     </>
   );
 }

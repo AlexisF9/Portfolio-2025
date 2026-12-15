@@ -93,6 +93,37 @@ export const en: Dictionary = {
       stage: "Internship",
     },
   },
+  propositions: {
+    title: "What I do for you",
+    subtitle:
+      "From showcase websites to business applications, as a full project or as extra hands for your team.",
+    items: [
+      {
+        name: "showcase",
+        title: "Showcase websites & landing pages",
+        text: "Fast websites, well ranked on search engines and easy to evolve.",
+      },
+      {
+        name: "webapp",
+        title: "Web applications",
+        text: "React, Vue.js or Angular interfaces connected to your APIs, e-commerce and business tools.",
+      },
+      {
+        name: "designSystem",
+        title: "Design systems",
+        text: "Component libraries documented in Storybook, Web Components built with Stencil.",
+      },
+      {
+        name: "accessibility",
+        title: "Accessibility",
+        text: "RGAA audits, screen reader testing and fixes for interfaces everyone can use.",
+      },
+    ],
+  },
+  lastRealisations: {
+    title: "Last projects",
+    seeAll: "See all {count} projects",
+  },
   projects: {
     title: "My projects",
     filters: {
